@@ -61,8 +61,8 @@ No external dependencies or API keys are required to run the demo.
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/<your-username>/<repo-name>.git
-cd <repo-name>
+git clone https://github.com/AyushSrivastav27/Claim-Shield.git
+cd Claim-Shield
 ```
 
 ### 2. Start a local server
