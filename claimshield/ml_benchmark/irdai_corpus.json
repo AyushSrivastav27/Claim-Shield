@@ -1,0 +1,602 @@
+[
+  {
+    "item": "BABY FOOD CERELAC TIN 400G",
+    "category": "STRICT_NON_PAYABLE",
+    "irdai_ref": "IRDAI List-I #1"
+  },
+  {
+    "item": "BABY UTILITIES WIPES PACK",
+    "category": "STRICT_NON_PAYABLE",
+    "irdai_ref": "IRDAI List-I #2"
+  },
+  {
+    "item": "SOFT TOUCH BABY DIAPER MEDIUM 10S",
+    "category": "STRICT_NON_PAYABLE",
+    "irdai_ref": "IRDAI List-I #4"
+  },
+  {
+    "item": "ADULT DIAPER UNDERPAD XLARGE",
+    "category": "STRICT_NON_PAYABLE",
+    "irdai_ref": "IRDAI List-I #42"
+  },
+  {
+    "item": "HAND SANITIZER STERILLIUM 500ML BTL",
+    "category": "STRICT_NON_PAYABLE",
+    "irdai_ref": "IRDAI List-I #16"
+  },
+  {
+    "item": "ASEPTOMAN RUB SANITISER 100ML",
+    "category": "STRICT_NON_PAYABLE",
+    "irdai_ref": "IRDAI List-I #16"
+  },
+  {
+    "item": "MINERAL WATER BISLERI 1LTRX4",
+    "category": "STRICT_NON_PAYABLE",
+    "irdai_ref": "IRDAI List-I #22"
+  },
+  {
+    "item": "ATTENDANT MEAL COUPON DIET PASS",
+    "category": "STRICT_NON_PAYABLE",
+    "irdai_ref": "IRDAI List-I #55"
+  },
+  {
+    "item": "GUEST BYSTANDER BEDDING CHARGE",
+    "category": "STRICT_NON_PAYABLE",
+    "irdai_ref": "IRDAI List-I #55"
+  },
+  {
+    "item": "ADMISSION REGISTRATION KIT FILE CHARGES",
+    "category": "STRICT_NON_PAYABLE",
+    "irdai_ref": "IRDAI List-I #61"
+  },
+  {
+    "item": "TPA PROCESSING DOCUMENTATION FEE",
+    "category": "STRICT_NON_PAYABLE",
+    "irdai_ref": "IRDAI List-I #63"
+  },
+  {
+    "item": "MRD MEDICAL RECORD PHOTOCOPY CHGS",
+    "category": "STRICT_NON_PAYABLE",
+    "irdai_ref": "IRDAI List-I #62"
+  },
+  {
+    "item": "DISCHARGE SUMMARY TYPING & FOLDER",
+    "category": "STRICT_NON_PAYABLE",
+    "irdai_ref": "IRDAI List-I #61"
+  },
+  {
+    "item": "PATIENT ID WRIST BAND TAG",
+    "category": "STRICT_NON_PAYABLE",
+    "irdai_ref": "IRDAI List-I #60"
+  },
+  {
+    "item": "MOUTH WASH CHLORHEXIDINE GARGLE NON-RX",
+    "category": "STRICT_NON_PAYABLE",
+    "irdai_ref": "IRDAI List-I #19"
+  },
+  {
+    "item": "TALCUM POWDER DUSTING NON MED",
+    "category": "STRICT_NON_PAYABLE",
+    "irdai_ref": "IRDAI List-I #27"
+  },
+  {
+    "item": "DISPOSABLE PAPER SLIPPERS PAIR",
+    "category": "STRICT_NON_PAYABLE",
+    "irdai_ref": "IRDAI List-I #28"
+  },
+  {
+    "item": "TISSUE PAPER BOX FACIAL",
+    "category": "STRICT_NON_PAYABLE",
+    "irdai_ref": "IRDAI List-I #31"
+  },
+  {
+    "item": "TOOTHBRUSH & PASTE HYGIENE KIT",
+    "category": "STRICT_NON_PAYABLE",
+    "irdai_ref": "IRDAI List-I #32"
+  },
+  {
+    "item": "BATHING TOWEL & SOAP PATIENT KIT",
+    "category": "STRICT_NON_PAYABLE",
+    "irdai_ref": "IRDAI List-I #30"
+  },
+  {
+    "item": "PLASTIC URINAL BEDPAN DISPOSABLE",
+    "category": "STRICT_NON_PAYABLE",
+    "irdai_ref": "IRDAI List-I #38"
+  },
+  {
+    "item": "THERMOMETER DIGITAL CLINICAL PERSONAL",
+    "category": "STRICT_NON_PAYABLE",
+    "irdai_ref": "IRDAI List-I #45"
+  },
+  {
+    "item": "PULSE OXIMETER HOME CLIP PERSONAL KIT",
+    "category": "STRICT_NON_PAYABLE",
+    "irdai_ref": "IRDAI List-I #48"
+  },
+  {
+    "item": "STEAM INHALER VAPORIZER PERSONAL",
+    "category": "STRICT_NON_PAYABLE",
+    "irdai_ref": "IRDAI List-I #46"
+  },
+  {
+    "item": "CREPE BANDAGE ELASTIC SUPPORT",
+    "category": "STRICT_NON_PAYABLE",
+    "irdai_ref": "IRDAI List-I #40"
+  },
+  {
+    "item": "ABDOMINAL BINDER BELT SUPPORT",
+    "category": "STRICT_NON_PAYABLE",
+    "irdai_ref": "IRDAI List-I #11"
+  },
+  {
+    "item": "KNEE IMMOBILIZER BRACE SUPPORT",
+    "category": "STRICT_NON_PAYABLE",
+    "irdai_ref": "IRDAI List-I #14"
+  },
+  {
+    "item": "CERVICAL COLLAR SOFT FOAM BELT",
+    "category": "STRICT_NON_PAYABLE",
+    "irdai_ref": "IRDAI List-I #12"
+  },
+  {
+    "item": "WALKING STICK CRUTCH AUXILIARY BELT",
+    "category": "STRICT_NON_PAYABLE",
+    "irdai_ref": "IRDAI List-I #35"
+  },
+  {
+    "item": "LUXURY DELUXE TV WIFI AMENITY FEE",
+    "category": "STRICT_NON_PAYABLE",
+    "irdai_ref": "IRDAI List-I #58"
+  },
+  {
+    "item": "BARBER HAIR CLIPPING HYGIENE SERVICE",
+    "category": "STRICT_NON_PAYABLE",
+    "irdai_ref": "IRDAI List-I #8"
+  },
+  {
+    "item": "EAU DE COLOGNE SPONGE WIPES PACK",
+    "category": "STRICT_NON_PAYABLE",
+    "irdai_ref": "IRDAI List-I #15"
+  },
+  {
+    "item": "COTTON BUDS EAR HYGIENE PACK",
+    "category": "STRICT_NON_PAYABLE",
+    "irdai_ref": "IRDAI List-I #9"
+  },
+  {
+    "item": "FOOD PROTEIN SUPPLEMENT HORLICKS TIN",
+    "category": "STRICT_NON_PAYABLE",
+    "irdai_ref": "IRDAI List-I #52"
+  },
+  {
+    "item": "WEIGHT SCALE REGISTRATION CHARTING FEE",
+    "category": "STRICT_NON_PAYABLE",
+    "irdai_ref": "IRDAI List-I #64"
+  },
+  {
+    "item": "HOME DROP TAXI NON EMERG FEE",
+    "category": "STRICT_NON_PAYABLE",
+    "irdai_ref": "IRDAI List-I #66"
+  },
+  {
+    "item": "LAUNDRY LINEN WASH AMENITY SURCHARGE",
+    "category": "STRICT_NON_PAYABLE",
+    "irdai_ref": "IRDAI List-I #57"
+  },
+  {
+    "item": "BIO MEDICAL WASTE ADMIN SURCHARGE FEE",
+    "category": "STRICT_NON_PAYABLE",
+    "irdai_ref": "IRDAI List-I #65"
+  },
+  {
+    "item": "DIETICIAN MEAL CHART DOCUMENTATION FEE",
+    "category": "STRICT_NON_PAYABLE",
+    "irdai_ref": "IRDAI List-I #54"
+  },
+  {
+    "item": "VISITOR PASS GATE ENTRY FILE CARD",
+    "category": "STRICT_NON_PAYABLE",
+    "irdai_ref": "IRDAI List-I #61"
+  },
+  {
+    "item": "STERILE NITRILE EXAM GLOVES PAIR X12",
+    "category": "SUBSUMED_PACKAGE",
+    "irdai_ref": "IRDAI List-II #14"
+  },
+  {
+    "item": "LATEX SURGICAL GLOVES 7.5 OT CONSUMABLE",
+    "category": "SUBSUMED_PACKAGE",
+    "irdai_ref": "IRDAI List-II #14"
+  },
+  {
+    "item": "DISPOVAN SYRINGE 5ML WITH NEEDLE",
+    "category": "SUBSUMED_PACKAGE",
+    "irdai_ref": "IRDAI List-II #29"
+  },
+  {
+    "item": "DISPOSABLE SYRINGE 10CC NEEDLE",
+    "category": "SUBSUMED_PACKAGE",
+    "irdai_ref": "IRDAI List-II #29"
+  },
+  {
+    "item": "INSULIN SYRINGE 1ML NEEDLE WARD",
+    "category": "SUBSUMED_PACKAGE",
+    "irdai_ref": "IRDAI List-II #29"
+  },
+  {
+    "item": "ABSORBENT COTTON WOOL ROLL SWAB",
+    "category": "SUBSUMED_PACKAGE",
+    "irdai_ref": "IRDAI List-II #8"
+  },
+  {
+    "item": "STERILE GAUZE SWAB DRESSING PAD",
+    "category": "SUBSUMED_PACKAGE",
+    "irdai_ref": "IRDAI List-II #13"
+  },
+  {
+    "item": "MICROPORE SURGICAL DRESSING TAPE",
+    "category": "SUBSUMED_PACKAGE",
+    "irdai_ref": "IRDAI List-II #21"
+  },
+  {
+    "item": "BETADINE POVIDONE SCRUB DRESSING WARD",
+    "category": "SUBSUMED_PACKAGE",
+    "irdai_ref": "IRDAI List-II #4"
+  },
+  {
+    "item": "SURGICAL SPIRIT ISOPROPYL SWAB WARD",
+    "category": "SUBSUMED_PACKAGE",
+    "irdai_ref": "IRDAI List-II #27"
+  },
+  {
+    "item": "THREE WAY STOP COCK IV CANNULA LINE",
+    "category": "SUBSUMED_PACKAGE",
+    "irdai_ref": "IRDAI List-II #31"
+  },
+  {
+    "item": "IV CANNULA VENFLON 20G CATHETER",
+    "category": "SUBSUMED_PACKAGE",
+    "irdai_ref": "IRDAI List-II #17"
+  },
+  {
+    "item": "INTRACATH IV DRIP TUBING SET",
+    "category": "SUBSUMED_PACKAGE",
+    "irdai_ref": "IRDAI List-II #18"
+  },
+  {
+    "item": "DISPOSABLE FACE MASK 3PLY OT CONSUMABLE",
+    "category": "SUBSUMED_PACKAGE",
+    "irdai_ref": "IRDAI List-II #12"
+  },
+  {
+    "item": "N95 RESPIRATOR MASK PPE OT CONSUMABLE",
+    "category": "SUBSUMED_PACKAGE",
+    "irdai_ref": "IRDAI List-II #24"
+  },
+  {
+    "item": "DISPOSABLE OT SURGEON GOWN DRAPE",
+    "category": "SUBSUMED_PACKAGE",
+    "irdai_ref": "IRDAI List-II #15"
+  },
+  {
+    "item": "SHOE COVER BOOTIES OT CONSUMABLE",
+    "category": "SUBSUMED_PACKAGE",
+    "irdai_ref": "IRDAI List-II #26"
+  },
+  {
+    "item": "SURGICAL CAP BOUFFANT OT CONSUMABLE",
+    "category": "SUBSUMED_PACKAGE",
+    "irdai_ref": "IRDAI List-II #6"
+  },
+  {
+    "item": "SURGICAL BLADE SCALPEL OT CONSUMABLE",
+    "category": "SUBSUMED_PACKAGE",
+    "irdai_ref": "IRDAI List-II #5"
+  },
+  {
+    "item": "ECG CHEST ELECTRODE MONITOR LEADS",
+    "category": "SUBSUMED_PACKAGE",
+    "irdai_ref": "IRDAI List-II #10"
+  },
+  {
+    "item": "NEBULIZATION MASK OXYGEN TUBING",
+    "category": "SUBSUMED_PACKAGE",
+    "irdai_ref": "IRDAI List-II #22"
+  },
+  {
+    "item": "OXYGEN NASAL PRONGS CANNULA TUBING",
+    "category": "SUBSUMED_PACKAGE",
+    "irdai_ref": "IRDAI List-II #23"
+  },
+  {
+    "item": "FOLEYS URINARY CATHETER TUBING UROBAG",
+    "category": "SUBSUMED_PACKAGE",
+    "irdai_ref": "IRDAI List-II #11"
+  },
+  {
+    "item": "RYLES NASOGASTRIC CATHETER TUBING",
+    "category": "SUBSUMED_PACKAGE",
+    "irdai_ref": "IRDAI List-II #25"
+  },
+  {
+    "item": "SUCTION CATHETER YANKAUER TUBING",
+    "category": "SUBSUMED_PACKAGE",
+    "irdai_ref": "IRDAI List-II #28"
+  },
+  {
+    "item": "GLUCOMETER STRIP BEDSIDE MONITORING",
+    "category": "SUBSUMED_PACKAGE",
+    "irdai_ref": "IRDAI List-III #7"
+  },
+  {
+    "item": "LANCET PRICK NEEDLE BEDSIDE STRIP",
+    "category": "SUBSUMED_PACKAGE",
+    "irdai_ref": "IRDAI List-III #8"
+  },
+  {
+    "item": "WARD DRESSING NURSING PROCEDURE SHIFT",
+    "category": "SUBSUMED_PACKAGE",
+    "irdai_ref": "IRDAI List-III #3"
+  },
+  {
+    "item": "INJECTION NURSING ADMINISTRATION WARD",
+    "category": "SUBSUMED_PACKAGE",
+    "irdai_ref": "IRDAI List-III #4"
+  },
+  {
+    "item": "IV INFUSION PUMP BEDSIDE MONITOR HOURLY",
+    "category": "SUBSUMED_PACKAGE",
+    "irdai_ref": "IRDAI List-III #11"
+  },
+  {
+    "item": "CARDIAC MONITOR BEDSIDE SHIFT HOURLY",
+    "category": "SUBSUMED_PACKAGE",
+    "irdai_ref": "IRDAI List-III #12"
+  },
+  {
+    "item": "OXIMETRY MONITOR BEDSIDE SHIFT HOURLY",
+    "category": "SUBSUMED_PACKAGE",
+    "irdai_ref": "IRDAI List-III #13"
+  },
+  {
+    "item": "BOYLES APPARATUS OT CONSUMABLE CIRCUIT",
+    "category": "SUBSUMED_PACKAGE",
+    "irdai_ref": "IRDAI List-III #15"
+  },
+  {
+    "item": "CAUTERY PENCIL PAD OT CONSUMABLE",
+    "category": "SUBSUMED_PACKAGE",
+    "irdai_ref": "IRDAI List-II #7"
+  },
+  {
+    "item": "STERILE DRAPE SHEET OT CONSUMABLE",
+    "category": "SUBSUMED_PACKAGE",
+    "irdai_ref": "IRDAI List-II #9"
+  },
+  {
+    "item": "MACKINTOSH DRAW SHEET WARD DRESSING",
+    "category": "SUBSUMED_PACKAGE",
+    "irdai_ref": "IRDAI List-II #19"
+  },
+  {
+    "item": "ENEMA WARD NURSING CONSUMABLE",
+    "category": "SUBSUMED_PACKAGE",
+    "irdai_ref": "IRDAI List-II #33"
+  },
+  {
+    "item": "TOURNIQUET PHLEBOTOMY COLLECTION TUBE",
+    "category": "SUBSUMED_PACKAGE",
+    "irdai_ref": "IRDAI List-II #32"
+  },
+  {
+    "item": "VACUTAINER EDTA COLLECTION TUBE",
+    "category": "SUBSUMED_PACKAGE",
+    "irdai_ref": "IRDAI List-II #34"
+  },
+  {
+    "item": "SPECIMEN COLLECTION TUBE STERILE CUP",
+    "category": "SUBSUMED_PACKAGE",
+    "irdai_ref": "IRDAI List-II #30"
+  },
+  {
+    "item": "INJ MEROPENEM 1GM IV ANTIBIOTIC VIAL",
+    "category": "PAYABLE_CLINICAL",
+    "irdai_ref": "Payable Pharmacy"
+  },
+  {
+    "item": "INJ PIPERACILLIN TAZOBACTAM 4.5G VIAL",
+    "category": "PAYABLE_CLINICAL",
+    "irdai_ref": "Payable Pharmacy"
+  },
+  {
+    "item": "INJ PANTAPRAZOLE 40MG IV VIAL",
+    "category": "PAYABLE_CLINICAL",
+    "irdai_ref": "Payable Pharmacy"
+  },
+  {
+    "item": "INJ ONDANSETRON 4MG IV AMP",
+    "category": "PAYABLE_CLINICAL",
+    "irdai_ref": "Payable Pharmacy"
+  },
+  {
+    "item": "INJ ENOXAPARIN CLEXANE 40MG ANTICOAGULANT",
+    "category": "PAYABLE_CLINICAL",
+    "irdai_ref": "Payable Pharmacy"
+  },
+  {
+    "item": "INJ PARACETAMOL 1GM IV INFUSION",
+    "category": "PAYABLE_CLINICAL",
+    "irdai_ref": "Payable Pharmacy"
+  },
+  {
+    "item": "NORMAL SALINE NS 0.9% 500ML IV INFUSION",
+    "category": "PAYABLE_CLINICAL",
+    "irdai_ref": "Payable IV Fluid"
+  },
+  {
+    "item": "RINGER LACTATE RL 500ML IV INFUSION",
+    "category": "PAYABLE_CLINICAL",
+    "irdai_ref": "Payable IV Fluid"
+  },
+  {
+    "item": "INJ NORADRENALINE 4MG VASOPRESSOR AMP",
+    "category": "PAYABLE_CLINICAL",
+    "irdai_ref": "Payable Critical Care"
+  },
+  {
+    "item": "INJ HUMAN ALBUMIN 20% 100ML INFUSION",
+    "category": "PAYABLE_CLINICAL",
+    "irdai_ref": "Payable Pharmacy"
+  },
+  {
+    "item": "LAPAROSCOPIC CHOLECYSTECTOMY SURGERY FEE",
+    "category": "PAYABLE_CLINICAL",
+    "irdai_ref": "Payable Surgery"
+  },
+  {
+    "item": "ANESTHESIOLOGIST PROFESSIONAL SURGERY FEE",
+    "category": "PAYABLE_CLINICAL",
+    "irdai_ref": "Payable Anesthesia"
+  },
+  {
+    "item": "MAJOR OPERATION THEATRE SURGERY TARIFF",
+    "category": "PAYABLE_CLINICAL",
+    "irdai_ref": "Payable OT"
+  },
+  {
+    "item": "INTENSIVE CARE ICU BED TARIFF PER DAY",
+    "category": "PAYABLE_CLINICAL",
+    "irdai_ref": "Payable ICU Tariff"
+  },
+  {
+    "item": "TWIN SHARING STANDARD WARD ROOM TARIFF",
+    "category": "PAYABLE_CLINICAL",
+    "irdai_ref": "Payable Room Tariff"
+  },
+  {
+    "item": "CONSULTANT PHYSICIAN DAILY VISIT TARIFF",
+    "category": "PAYABLE_CLINICAL",
+    "irdai_ref": "Payable Consultation"
+  },
+  {
+    "item": "TITANIUM DISTAL TIBIA LOCKING PLATE IMPLANT",
+    "category": "PAYABLE_CLINICAL",
+    "irdai_ref": "Payable Implant (Sticker Req)"
+  },
+  {
+    "item": "TITANIUM CORTICAL LOCKING SCREWS IMPLANT",
+    "category": "PAYABLE_CLINICAL",
+    "irdai_ref": "Payable Implant (Sticker Req)"
+  },
+  {
+    "item": "DRUG ELUTING CORONARY STENT NPPA IMPLANT",
+    "category": "PAYABLE_CLINICAL",
+    "irdai_ref": "Payable NPPA Stent"
+  },
+  {
+    "item": "HYDROPHOBIC FOLDABLE ACRYLIC IOL IMPLANT",
+    "category": "PAYABLE_CLINICAL",
+    "irdai_ref": "Payable Cataract Implant"
+  },
+  {
+    "item": "PROLENE HERNIA MESH PROSTHESIS IMPLANT",
+    "category": "PAYABLE_CLINICAL",
+    "irdai_ref": "Payable Surgical Mesh"
+  },
+  {
+    "item": "VICRYL 2-0 ABSORBABLE SUTURE SURGERY",
+    "category": "PAYABLE_CLINICAL",
+    "irdai_ref": "Payable OT Suture"
+  },
+  {
+    "item": "LAPAROSCOPIC TROCAR HARMONIC SURGERY",
+    "category": "PAYABLE_CLINICAL",
+    "irdai_ref": "Payable Laparoscopy"
+  },
+  {
+    "item": "CBC COMPLETE BLOOD COUNT LAB TEST",
+    "category": "PAYABLE_CLINICAL",
+    "irdai_ref": "Payable Lab Investigation"
+  },
+  {
+    "item": "SERUM CREATININE LFT PANEL LAB TEST",
+    "category": "PAYABLE_CLINICAL",
+    "irdai_ref": "Payable Lab Investigation"
+  },
+  {
+    "item": "PROCALCITONIN CRP SEPSIS LAB TEST",
+    "category": "PAYABLE_CLINICAL",
+    "irdai_ref": "Payable Lab Investigation"
+  },
+  {
+    "item": "ARTERIAL BLOOD GAS ABG LAB TEST",
+    "category": "PAYABLE_CLINICAL",
+    "irdai_ref": "Payable ICU Lab"
+  },
+  {
+    "item": "BLOOD CULTURE SENSITIVITY LAB TEST",
+    "category": "PAYABLE_CLINICAL",
+    "irdai_ref": "Payable Microbiology"
+  },
+  {
+    "item": "HRCT CHEST CECT CONTRAST RADIOLOGY SCAN",
+    "category": "PAYABLE_CLINICAL",
+    "irdai_ref": "Payable Radiology"
+  },
+  {
+    "item": "USG WHOLE ABDOMEN PELVIS RADIOLOGY SCAN",
+    "category": "PAYABLE_CLINICAL",
+    "irdai_ref": "Payable Radiology"
+  },
+  {
+    "item": "2D ECHO DOPPLER CARDIOLOGY DIAGNOSTIC SCAN",
+    "category": "PAYABLE_CLINICAL",
+    "irdai_ref": "Payable Diagnostics"
+  },
+  {
+    "item": "DIGITAL X-RAY CHEST PA RADIOLOGY SCAN",
+    "category": "PAYABLE_CLINICAL",
+    "irdai_ref": "Payable Radiology"
+  },
+  {
+    "item": "PACKED RED BLOOD CELLS PRBC TRANSFUSION",
+    "category": "PAYABLE_CLINICAL",
+    "irdai_ref": "Payable Blood Bank"
+  },
+  {
+    "item": "INVASIVE MECHANICAL VENTILATOR ICU DAY",
+    "category": "PAYABLE_CLINICAL",
+    "irdai_ref": "Payable Critical Care"
+  },
+  {
+    "item": "BIPAP NON INVASIVE VENTILATOR ICU DAY",
+    "category": "PAYABLE_CLINICAL",
+    "irdai_ref": "Payable Critical Care"
+  },
+  {
+    "item": "HEMODIALYSIS SLED NEPHROLOGY THERAPY",
+    "category": "PAYABLE_CLINICAL",
+    "irdai_ref": "Payable Procedure"
+  },
+  {
+    "item": "ENDOSCOPIC ERCP BILIARY STENT SURGERY",
+    "category": "PAYABLE_CLINICAL",
+    "irdai_ref": "Payable Procedure"
+  },
+  {
+    "item": "HISTOPATHOLOGY BIOPSY PATHOLOGY LAB TEST",
+    "category": "PAYABLE_CLINICAL",
+    "irdai_ref": "Payable Pathology"
+  },
+  {
+    "item": "DENGUE NS1 ANTIGEN ELISA LAB TEST",
+    "category": "PAYABLE_CLINICAL",
+    "irdai_ref": "Payable Lab Investigation"
+  },
+  {
+    "item": "TROPONIN-I CARDIAC MARKER LAB TEST",
+    "category": "PAYABLE_CLINICAL",
+    "irdai_ref": "Payable Lab Investigation"
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "name": "claimshield-tpa-shield",
+  "version": "1.0.0",
+  "description": "ClaimShield — Pre-Submission Cashless Insurance (TPA) Claim-Rejection Shield for Small Indian Hospitals",
+  "scripts": {
+    "start": "npx --yes serve -l 8142 .",
+    "benchmark": "python3 ml_benchmark/train_irdai_classifier.py"
+  },
+  "keywords": [
+    "healthtech",
+    "fintech",
+    "irdai",
+    "tpa",
+    "nhcx",
+    "fhir",
+    "indian-healthcare"
+  ],
+  "license": "MIT"
+}

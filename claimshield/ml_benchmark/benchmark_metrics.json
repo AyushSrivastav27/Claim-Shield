@@ -1,0 +1,12 @@
+{
+  "distinct_irdai_items": 120,
+  "augmented_training_samples": 180,
+  "unseen_holdout_samples": 30,
+  "holdout_accuracy_pct": 90.0,
+  "five_fold_cv_accuracy_pct": 93.33,
+  "classes": [
+    "PAYABLE_CLINICAL",
+    "SUBSUMED_PACKAGE",
+    "STRICT_NON_PAYABLE"
+  ]
+}

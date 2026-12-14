@@ -1,0 +1,808 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ClaimShield — Cashless Insurance (TPA) Claim-Rejection Shield</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ==================== STICKY EDITORIAL HEADER ==================== -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#top" class="brand-lockup" aria-label="ClaimShield Home">
+        <svg width="28" height="28" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <circle cx="16" cy="16" r="14" stroke="#234696" stroke-width="2"/>
+          <path d="M16 5C11 9 11 23 16 27M16 5C21 9 21 23 16 27M5 16H27" stroke="#234696" stroke-width="1.5"/>
+          <circle cx="23" cy="9" r="3.5" fill="#E86A24"/>
+        </svg>
+        <span>ClaimShield <span style="color:var(--tangerine); font-style:italic; font-weight:600;">TPA Desk</span></span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary sections">
+        <a class="nav-link" href="#why-hospitals-bleed">Why Claims Bleed</a>
+        <a class="nav-link" href="#pinned-showcase">Hospital Wheel</a>
+        <a class="nav-link" href="#card-stack-reveal">Rescued Dossiers</a>
+        <a class="nav-link" href="#how-it-works">How It Works</a>
+        <a class="nav-link" href="#live-workbench">Live Workbench</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="btn btn-outline" id="openDoctorPopupBtn" title="Open synced Doctor Mobile PWA window">
+          Doctor 15s PWA ↗
+        </button>
+        <a href="#live-workbench" class="btn btn-cobalt">Scrub Live Claim</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ==================== SLIDE-STYLE HERO COVER ==================== -->
+    <section class="editorial-shell" aria-labelledby="hero-heading">
+      <div class="slide-frame hero-frame">
+        <div class="hero-top-row">
+          <div style="display:flex; align-items:center; gap:0.75rem;">
+            <svg width="34" height="34" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+              <circle cx="18" cy="18" r="15.5" stroke="#234696" stroke-width="1.8"/>
+              <ellipse cx="18" cy="18" rx="8" ry="15.5" stroke="#234696" stroke-width="1.4"/>
+              <path d="M4 13.5H32M4 22.5H32" stroke="#234696" stroke-width="1.4"/>
+            </svg>
+            <div>
+              <div style="font-weight:800; font-size:1.05rem; letter-spacing:-0.02em;">ClaimShield Health</div>
+              <div style="font-size:0.76rem; color:var(--ink-secondary);">Pre-Submission TPA Revenue Protection</div>
+            </div>
+          </div>
+
+          <div style="display:flex; flex-wrap:wrap; gap:0.5rem;">
+            <span class="tangerine-capsule">IRDAI Circular 84/5/2024 Ready</span>
+            <span class="tangerine-capsule">NHCX FHIR Compatible</span>
+          </div>
+        </div>
+
+        <div class="hero-middle-row">
+          <div>
+            <p class="subhead-italic" style="font-size:1.18rem; margin-bottom:0.55rem;">
+              The surgery succeeded—why lose 15% of the cashless bill?
+            </p>
+            <div class="hero-meta-strip">
+              <span><strong>20–60 Bed Hospitals</strong></span>
+              <span>Zero Clinical AI Liability</span>
+              <span>claimshield.health</span>
+            </div>
+            <div class="hero-kpi-pills">
+              <a href="#live-workbench" class="btn btn-tangerine">Launch Dual-PDF Claim X-Ray →</a>
+              <a href="#pinned-showcase" class="btn btn-outline">Explore 5 Hospital Case Studies ↓</a>
+            </div>
+          </div>
+
+          <p class="hero-editorial-copy">
+            Small Indian hospitals lose <strong>8–18% of billed cashless revenue</strong> and endure 45–90 day TPA query freezes over unbundled IRDAI consumables, proportionate room-rent haircuts, and missing 15-second clinical proofs. We audit and fix every trap <em>before</em> submission.
+          </p>
+        </div>
+
+        <div class="hero-bottom-row">
+          <h1 id="hero-heading" class="hero-giant-word">
+            claim<span class="pill-ring">shield</span>
+          </h1>
+
+          <!-- Editorial TPA Stamp, Claim-Audit Sticker & Hand-Sketched Graffiti Cluster -->
+          <div class="hero-art-cluster" aria-hidden="true">
+            <!-- Architectural Medical-Shield & Document Grid Watermark -->
+            <svg class="hero-watermark-svg" viewBox="0 0 360 220" fill="none">
+              <path d="M235 16L315 48V112C315 162 281 198 235 210C189 198 155 162 155 112V48L235 16Z" stroke="#234696" stroke-width="2.2" stroke-dasharray="6 6" opacity="0.16"/>
+              <path d="M10 155H95L112 118L130 178L148 134L162 155H345" stroke="#E86A24" stroke-width="2" opacity="0.22"/>
+              <circle cx="235" cy="112" r="68" stroke="#234696" stroke-width="1.4" opacity="0.12"/>
+            </svg>
+
+            <!-- Hand-Drawn Graffiti Note & Curved Arrow -->
+            <div class="hero-graffiti-callout">
+              <span class="graffiti-tag">₹0 Unfair TPA Cut! ✦</span>
+              <svg width="58" height="36" viewBox="0 0 58 36" fill="none">
+                <path d="M4 6C24 4 40 12 49 29M49 29L39 26M49 29L53 19" stroke="#E86A24" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+
+            <!-- Tactile Hospital Claim-Scrubbed Audit Ticket Sticker -->
+            <div class="hero-claim-sticker">
+              <div class="sticker-top">
+                <span class="sticker-id">IPD BILL #4092 • SCRUBBED</span>
+                <span class="sticker-score-pill">96 / 100 READY</span>
+              </div>
+              <div class="sticker-checks">
+                <div><span class="chk">✓</span> Schedule-I Gloves &amp; Syringes Bundled</div>
+                <div><span class="chk">✓</span> Room-Rent ₹22,000 Haircut Blocked</div>
+                <div><span class="chk">✓</span> Doctor 15s SpO2 Tap E-Signed</div>
+              </div>
+              <div class="sticker-footer">
+                <span>Protected Payout: <strong>₹1,18,400</strong></span>
+                <span class="sticker-nhcx">NHCX FHIR ✓</span>
+              </div>
+            </div>
+
+            <!-- Circular IRDAI Verified Ink Rubber-Stamp Badge -->
+            <div class="hero-rubber-stamp">
+              <svg viewBox="0 0 132 132" width="124" height="124">
+                <defs>
+                  <path id="stampCirclePath" d="M 66, 66 m -48, 0 a 48,48 0 1,1 96,0 a 48,48 0 1,1 -96,0" />
+                </defs>
+                <circle cx="66" cy="66" r="61" fill="#FAF9F6" stroke="#E86A24" stroke-width="2.2" stroke-dasharray="5 3"/>
+                <circle cx="66" cy="66" r="55" fill="none" stroke="#234696" stroke-width="1.5"/>
+                <circle cx="66" cy="66" r="35" fill="rgba(35,70,150,0.07)" stroke="#234696" stroke-width="1.3"/>
+                <text fill="#234696" font-size="8.6" font-weight="800" letter-spacing="1.75">
+                  <textPath href="#stampCirclePath" startOffset="2%">
+                    FIRST-PASS TPA SHIELD • IRDAI 84/5/2024 •
+                  </textPath>
+                </text>
+                <!-- Center Shield + Checkmark Icon -->
+                <path d="M66 44L82 50.5V65C82 76.2 75.2 84.5 66 88C56.8 84.5 50 76.2 50 65V50.5L66 44Z" fill="#234696"/>
+                <path d="M59.5 66.5L64.2 71.2L73.5 61.5" stroke="#FFB084" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SLIDE-STYLE PROBLEM & VALUE PILLARS ==================== -->
+    <section id="why-hospitals-bleed" class="editorial-shell" aria-labelledby="what-heading">
+      <div class="slide-frame">
+        <h2 id="what-heading" class="display-cobalt" style="font-size:clamp(2.3rem, 5.6vw, 4.6rem); margin-bottom:1.5rem;">
+          <span class="pill-ring">why cashless</span> bills bleed?
+        </h2>
+
+        <div class="editorial-two-col">
+          <div>
+            <h3 class="subhead-italic" style="font-size:1.35rem; margin-bottom:0.65rem;">
+              Financial Protection Against Silent TPA Deductions
+            </h3>
+            <p style="font-size:0.95rem; line-height:1.62; color:var(--ink-secondary); max-width:56ch; margin:0 0 1rem 0;">
+              When a patient walks out "cashless", 30-bed nursing homes rarely receive 100% of the approved bill. Billing clerks manually assemble PDFs under discharge pressure—missing Schedule-I non-payable bundling rules, room-category proportionality math, 85% enhancement cutoffs, and exact PED diagnosis dates.
+            </p>
+            <div style="display:flex; flex-wrap:wrap; gap:0.6rem;">
+              <span class="tangerine-capsule">₹8,000 Cr/yr Indian Hospital Leak</span>
+              <span class="tangerine-capsule">100% Deterministic Tariff Math</span>
+              <span class="tangerine-capsule">15-Sec Doctor Mobile Sign-Off</span>
+            </div>
+          </div>
+
+          <div class="editorial-photo-card">
+            <img src="assets/client-1.jpg" alt="Hospital billing coordinator and senior doctor reviewing cashless claim documents together" />
+          </div>
+        </div>
+
+        <div style="margin-top:1.75rem;">
+          <p class="subhead-italic" style="font-size:1.05rem;">Core Revenue Shields</p>
+        </div>
+        <div class="feature-icon-row">
+          <div class="icon-pillar">
+            <div class="cobalt-icon-box" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M9 3v18M14 9h4M14 15h4"/></svg>
+            </div>
+            <div>
+              <div style="font-weight:800; font-size:0.88rem; color:var(--cobalt);">Dual-PDF Bounding X-Ray</div>
+              <div style="font-size:0.78rem; color:var(--ink-secondary); margin-top:2px;">Links risky bill lines directly to scanned discharge notes.</div>
+            </div>
+          </div>
+
+          <div class="icon-pillar">
+            <div class="cobalt-icon-box" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+            </div>
+            <div>
+              <div style="font-weight:800; font-size:0.88rem; color:var(--cobalt);">Proportionate Room Math</div>
+              <div style="font-size:0.78rem; color:var(--ink-secondary); margin-top:2px;">Prevents 50% surgeon &amp; OT cuts from room upgrades.</div>
+            </div>
+          </div>
+
+          <div class="icon-pillar">
+            <div class="cobalt-icon-box" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="6" y="2" width="12" height="20" rx="2"/><circle cx="12" cy="18" r="1"/></svg>
+            </div>
+            <div>
+              <div style="font-weight:800; font-size:0.88rem; color:var(--cobalt);">15-Sec Doctor Sign-Off</div>
+              <div style="font-size:0.78rem; color:var(--ink-secondary); margin-top:2px;">Live WebSocket mobile card—zero clerk medical guesswork.</div>
+            </div>
+          </div>
+
+          <div class="icon-pillar">
+            <div class="cobalt-icon-box" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+            </div>
+            <div>
+              <div style="font-weight:800; font-size:0.88rem; color:var(--cobalt);">3-Hour IRDAI SLA Shield</div>
+              <div style="font-size:0.78rem; color:var(--ink-secondary); margin-top:2px;">Enforces Circular 84/5/2024 insurer delay liability.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         SIGNATURE EFFECT #1: PINNED HOSPITAL CLIENT SHOWCASE (WHEEL + CROSS-FADE)
+         ======================================================================= -->
+    <section id="pinned-showcase" class="pinned-showcase-track" aria-label="Pinned Hospital Client Showcase">
+      <div class="pinned-showcase-stage">
+        <!-- Cross-fading full-bleed background photos -->
+        <div class="showcase-bg-stack" id="showcaseBgStack" aria-hidden="true">
+          <div class="showcase-bg-layer is-active"><img src="assets/client-1.jpg" alt="" /></div>
+          <div class="showcase-bg-layer"><img src="assets/client-2.jpg" alt="" /></div>
+          <div class="showcase-bg-layer"><img src="assets/client-3.jpg" alt="" /></div>
+          <div class="showcase-bg-layer"><img src="assets/client-4.jpg" alt="" /></div>
+          <div class="showcase-bg-layer"><img src="assets/client-5.jpg" alt="" /></div>
+        </div>
+        <div class="showcase-dark-overlay" aria-hidden="true"></div>
+
+        <!-- Foreground Wheel + Synced Client Logo & Description -->
+        <div class="showcase-foreground">
+          <div>
+            <div class="showcase-eyebrow">
+              <span>Pinned Hospital Showcase • Scroll to Spin Wheel</span>
+            </div>
+            <p style="margin:0.85rem 0 0.2rem; font-size:0.92rem; color:rgba(255,255,255,0.72);">
+              How 20–60 bed Indian nursing homes plug cashless leaks across major TPAs:
+            </p>
+
+            <div class="wheel-viewport" aria-label="Partner Hospitals Wheel">
+              <div class="wheel-center-highlight" aria-hidden="true"></div>
+              <ul class="wheel-list" id="hospitalWheelList">
+                <!-- Populated & synced dynamically via app.js -->
+              </ul>
+            </div>
+
+            <div class="showcase-progress-dots" id="showcaseDots" aria-label="Select hospital showcase item"></div>
+          </div>
+
+          <!-- Right Synced Logo + Case Description Card -->
+          <div class="showcase-detail-panel" id="showcaseDetailPanel" aria-live="polite">
+            <div class="client-logo-row">
+              <div class="client-logo-badge">
+                <div class="client-emblem" id="scLogoSvg"></div>
+                <div>
+                  <div id="scHospitalMeta" style="font-size:0.75rem; font-style:italic; font-weight:700; color:var(--tangerine);"></div>
+                  <div id="scHospitalName" style="font-size:1.22rem; font-weight:800; color:var(--cobalt); letter-spacing:-0.025em;"></div>
+                </div>
+              </div>
+              <span class="tangerine-capsule" id="scSavedBadge" style="background:#FFF;"></span>
+            </div>
+
+            <div style="margin-top:1.15rem;">
+              <div class="subhead-italic" id="scTrapType" style="font-size:0.95rem; margin-bottom:0.4rem;"></div>
+              <p id="scDescription" style="font-size:0.9rem; line-height:1.58; color:var(--ink-secondary); margin:0 0 1.2rem 0;"></p>
+            </div>
+
+            <div style="display:grid; grid-template-columns:1fr 1fr; gap:0.75rem; margin-bottom:1.25rem;">
+              <div style="background:#FFFFFF; border:1px solid var(--border-hairline); border-radius:14px; padding:0.75rem 0.9rem;">
+                <div style="font-size:0.72rem; color:var(--ink-secondary);">First-Pass Approval</div>
+                <div id="scApprovalMetric" style="font-size:1.28rem; font-weight:900; color:var(--cobalt); margin-top:2px;"></div>
+              </div>
+              <div style="background:var(--tangerine-soft); border:1px solid rgba(232,106,36,0.35); border-radius:14px; padding:0.75rem 0.9rem;">
+                <div style="font-size:0.72rem; color:var(--tangerine-deep);">Discharge Turnaround</div>
+                <div id="scTatMetric" style="font-size:1.28rem; font-weight:900; color:var(--tangerine-deep); margin-top:2px;"></div>
+              </div>
+            </div>
+
+            <button type="button" class="btn btn-cobalt" id="scLoadCaseBtn" style="width:100%; padding:0.72rem 1rem;">
+              Load This Hospital's Claim in Live Workbench →
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         SIGNATURE EFFECT #2: CARD-STACK SLIDE-UP REVEAL
+         ======================================================================= -->
+    <section id="card-stack-reveal" class="card-stack-track" aria-label="Rescued Claim Card-Stack Reveal">
+      <div class="card-stack-sticky">
+        <div class="stack-header-bar">
+          <div>
+            <p class="subhead-italic" style="font-size:1rem;">Scroll-Linked Physical Card Deck</p>
+            <h2 class="display-cobalt" style="font-size:clamp(2rem, 4.4vw, 3.5rem);">
+              rescued claim <span class="pill-ring">dossiers</span>
+            </h2>
+          </div>
+          <div style="display:flex; align-items:center; gap:0.75rem;">
+            <span class="tangerine-capsule" id="stackCounterBadge">Card 01 / 05</span>
+            <a href="#live-workbench" class="btn btn-tangerine">Try Scrubber Yourself →</a>
+          </div>
+        </div>
+
+        <div class="stack-deck-viewport" id="stackDeckViewport">
+          <!-- 5 Rounded Cards rising from bottom and covering previous card -->
+          <article class="stack-slide-card" data-stack-idx="0" style="z-index:1;">
+            <img src="assets/client-1.jpg" alt="Sunrise Multispecialty Jaipur billing audit" />
+            <div class="stack-card-gradient"></div>
+            <div class="stack-card-caption">
+              <div class="stack-card-copy">
+                <span class="stack-card-pill">01 • Room-Rent Proportionate Haircut Prevented</span>
+                <h3 class="stack-card-title">Sunrise Multispecialty Hospital, Jaipur</h3>
+                <p class="stack-card-desc">Flagged a ₹3,000-cap patient placed in a ₹6,000 Deluxe room pre-surgery—preventing a ₹22,000 proportionate deduction across surgeon &amp; OT fees and bundling ₹6,400 in Schedule-I consumables.</p>
+              </div>
+              <button type="button" class="btn btn-tangerine stack-jump-btn" data-case="sunrise">Inspect Claim #1 →</button>
+            </div>
+          </article>
+
+          <article class="stack-slide-card" data-stack-idx="1" style="z-index:2; transform:translate3d(0, 105%, 0);">
+            <img src="assets/client-2.jpg" alt="Aarogya Ortho and Trauma Centre Pune surgical review" />
+            <div class="stack-card-gradient"></div>
+            <div class="stack-card-caption">
+              <div class="stack-card-copy">
+                <span class="stack-card-pill">02 • Implant 3-Proof Vault &amp; PED Wording Guard</span>
+                <h3 class="stack-card-title">Aarogya Ortho &amp; Trauma Centre, Pune</h3>
+                <p class="stack-card-desc">Matched Titanium Tibia Locking Plate barcode sticker + GST vendor invoice pre-discharge and corrected a vague resident note ("DM ~2–3 yrs" → documented 14 mos) on a 22-month policy, rescuing ₹62,500.</p>
+              </div>
+              <button type="button" class="btn btn-tangerine stack-jump-btn" data-case="aarogya">Inspect Claim #2 →</button>
+            </div>
+          </article>
+
+          <article class="stack-slide-card" data-stack-idx="2" style="z-index:3; transform:translate3d(0, 105%, 0);">
+            <img src="assets/client-3.jpg" alt="Kaveri Maternity and Eye Hospital smooth family discharge" />
+            <div class="stack-card-gradient"></div>
+            <div class="stack-card-caption">
+              <div class="stack-card-copy">
+                <span class="stack-card-pill">03 • GIPSA PPN Package Unbundling Shield</span>
+                <h3 class="stack-card-title">Kaveri Maternity &amp; Eye Hospital, Bhopal</h3>
+                <p class="stack-card-desc">Caught separate OT, biometry &amp; post-op kit lines billed outside New India Assurance's fixed GIPSA cataract package—clearing final discharge in 1 hr 40 mins with zero out-of-pocket shock.</p>
+              </div>
+              <button type="button" class="btn btn-tangerine stack-jump-btn" data-case="kaveri">Inspect Claim #3 →</button>
+            </div>
+          </article>
+
+          <article class="stack-slide-card" data-stack-idx="3" style="z-index:4; transform:translate3d(0, 105%, 0);">
+            <img src="assets/client-4.jpg" alt="Metro Heart and ICU cardiologist signing off on mobile" />
+            <div class="stack-card-gradient"></div>
+            <div class="stack-card-caption">
+              <div class="stack-card-copy">
+                <span class="stack-card-pill">04 • 15-Sec Doctor WebSocket ICU Attestation</span>
+                <h3 class="stack-card-title">Metro Heart &amp; Critical Care, Lucknow</h3>
+                <p class="stack-card-desc">Auto-detected running bill crossing 85% of initial ₹65k pre-auth on Day 3 and pushed a 1-tap SpO2 &amp; sepsis-marker confirmation to the intensivist's phone—securing interim enhancement in 38 minutes.</p>
+              </div>
+              <button type="button" class="btn btn-tangerine stack-jump-btn" data-case="sunrise">Try Doctor Sign-Off →</button>
+            </div>
+          </article>
+
+          <article class="stack-slide-card" data-stack-idx="4" style="z-index:5; transform:translate3d(0, 105%, 0);">
+            <img src="assets/client-5.jpg" alt="Lifeline Surgical Clinic Dehradun administrative team" />
+            <div class="stack-card-gradient"></div>
+            <div class="stack-card-caption">
+              <div class="stack-card-copy">
+                <span class="stack-card-pill">05 • IRDAI 3-Hour SLA Clock &amp; NHCX FHIR Rail</span>
+                <h3 class="stack-card-title">Lifeline Surgical Nursing Home, Dehradun</h3>
+                <p class="stack-card-desc">Enforced IRDAI Master Circular 84/5/2024 3-hour final discharge turnaround and exported standardized NHCX HCX-FHIR JSON packets—cutting receivable DSO from 61 days to 14 days.</p>
+              </div>
+              <button type="button" class="btn btn-tangerine stack-jump-btn" data-case="aarogya">View 3-Hr SLA &amp; NHCX →</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SLIDE-STYLE STAIRCASE WORKFLOW & MYTHS ==================== -->
+    <section id="how-it-works" class="editorial-shell" aria-labelledby="how-heading">
+      <div class="slide-frame" style="padding-bottom:3.4rem;">
+        <div class="editorial-two-col" style="align-items:start;">
+          <div>
+            <h2 id="how-heading" class="display-cobalt" style="font-size:clamp(2.3rem, 5.2vw, 4.4rem);">
+              how claimshield<br /><span class="pill-ring">works</span>
+            </h2>
+          </div>
+          <p style="font-size:0.92rem; line-height:1.6; color:var(--ink-secondary); margin:0.4rem 0 0 0;">
+            A neuro-symbolic pipeline built for 20–60 bed hospitals: deterministic Python/JS rules execute 100% exact IRDAI &amp; GIPSA arithmetic (zero LLM math hallucination), while chart-grounded AI + live WebSockets close clinical evidence gaps in 15 seconds.
+          </p>
+        </div>
+
+        <!-- 5-Step Staircase (Exact Homage to Uploaded Slide 3 Left & Slide 4 Left) -->
+        <div class="staircase-grid">
+          <div class="stair-step">
+            <div class="stair-num">1</div>
+            <div class="stair-title">Drop Draft PDFs</div>
+            <div class="stair-desc">Upload draft itemized bill, discharge summary &amp; policy room-cap card before TPA submission.</div>
+          </div>
+          <div class="stair-step">
+            <div class="stair-num">2</div>
+            <div class="stair-title">Layout &amp; BBox X-Ray</div>
+            <div class="stair-desc">PyMuPDF + OCR map every billed line item, tariff &amp; clinical note with clickable (x,y,w,h) coordinates.</div>
+          </div>
+          <div class="stair-step">
+            <div class="stair-num">3</div>
+            <div class="stair-title">IRDAI &amp; Tariff Math</div>
+            <div class="stair-desc">Flag Schedule-I consumables, room-rent proportionate cuts, GIPSA caps &amp; 85% enhancement drift.</div>
+          </div>
+          <div class="stair-step">
+            <div class="stair-num">4</div>
+            <div class="stair-title">15s Doctor Tap</div>
+            <div class="stair-desc">WebSocket card lets the treating doctor confirm admission vitals or exact PED dates in one tap.</div>
+          </div>
+          <div class="stair-step">
+            <div class="stair-num">5</div>
+            <div class="stair-title">File &amp; Track 3h SLA</div>
+            <div class="stair-desc">Export 95%+ Readiness PDF + NHCX FHIR JSON and start IRDAI's 3-hour statutory discharge timer.</div>
+          </div>
+        </div>
+
+        <!-- Separating TPA Myths from IRDAI Facts (Homage to Uploaded Slide 4 Right) -->
+        <div class="trap-capsules-grid">
+          <div class="trap-capsule-card">
+            <div class="trap-x-badge" aria-hidden="true">×</div>
+            <div class="trap-oval">"Consumables Are Always Lost"</div>
+            <div class="trap-caption">IRDAI mandates procedure-linked items (gloves, syringes) be subsumed into packages—not deducted when bundled properly.</div>
+          </div>
+          <div class="trap-capsule-card">
+            <div class="trap-x-badge" aria-hidden="true">×</div>
+            <div class="trap-oval">"Enhance At Final Discharge"</div>
+            <div class="trap-caption">Post-discharge enhancements get auto-rejected. Alerting at 85% running-bill drift rescues interim approvals.</div>
+          </div>
+          <div class="trap-capsule-card">
+            <div class="trap-x-badge" aria-hidden="true">×</div>
+            <div class="trap-oval">"Room Upgrade Only Costs Rent"</div>
+            <div class="trap-caption">Exceeding room caps triggers proportionate 30–50% cuts on surgeon &amp; OT fees—caught instantly by our simulator.</div>
+          </div>
+          <div class="trap-capsule-card">
+            <div class="trap-x-badge" aria-hidden="true">×</div>
+            <div class="trap-oval">"8-Hr TPA Wait Is Normal"</div>
+            <div class="trap-caption">IRDAI Circular 84/5/2024 mandates 3-hour final discharge decisions—delay costs fall on insurer shareholder funds.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         FULL INTERACTIVE CLAIMSHIELD PRODUCT WORKBENCH (LIKE SWADWISE DEMO)
+         ======================================================================= -->
+    <section id="live-workbench" class="editorial-shell" aria-labelledby="workbench-heading">
+      <div class="slide-frame">
+        <div class="workbench-header">
+          <div>
+            <p class="subhead-italic" style="font-size:1.05rem;">Interactive Prototype • Zero Fake Static Screens</p>
+            <h2 id="workbench-heading" class="display-cobalt" style="font-size:clamp(2.1rem, 4.5vw, 3.7rem);">
+              live claim <span class="pill-ring">workbench</span>
+            </h2>
+          </div>
+          <div style="display:flex; flex-wrap:wrap; gap:0.55rem;">
+            <label class="btn btn-outline" style="cursor:pointer;">
+              <input type="file" id="customBillUpload" accept=".pdf,.txt,.csv,.json" hidden />
+              Upload Custom Bill / PDF ↑
+            </label>
+            <button type="button" class="btn btn-cobalt" id="resetCaseBtn">Reset Active Case ↺</button>
+          </div>
+        </div>
+
+        <!-- Case Switcher -->
+        <div class="case-switcher-bar" role="group" aria-label="Select hospital claim scenario">
+          <span style="font-size:0.78rem; font-weight:800; color:var(--cobalt); margin-right:0.3rem;">ACTIVE HOSPITAL CLAIM:</span>
+          <button type="button" class="case-chip" data-select-case="sunrise" aria-pressed="true">
+            1. Sunrise Jaipur • Lap Chole + ICU (₹1,18,400)
+          </button>
+          <button type="button" class="case-chip" data-select-case="aarogya" aria-pressed="false">
+            2. Aarogya Pune • Tibia Implant + PED Trap (₹1,64,000)
+          </button>
+          <button type="button" class="case-chip" data-select-case="kaveri" aria-pressed="false">
+            3. Kaveri Bhopal • GIPSA Cataract PPN (₹46,500)
+          </button>
+          <span id="uploadedFileBadge" class="tangerine-capsule" hidden></span>
+        </div>
+
+        <!-- Live Readiness Score & At-Risk Rupee Ribbon -->
+        <div class="score-ribbon">
+          <div class="metric-tile highlight-cobalt">
+            <div class="metric-label">Claim Readiness Score</div>
+            <div class="metric-value" id="readinessScoreVal">58 / 100</div>
+            <div id="readinessStatusText" style="font-size:0.75rem; color:var(--ink-secondary); margin-top:2px;">High TPA Deduction Risk</div>
+          </div>
+          <div class="metric-tile highlight-tangerine">
+            <div class="metric-label">Preventable TPA Haircut At Risk</div>
+            <div class="metric-value" id="atRiskRupeesVal" style="color:var(--tangerine-deep);">₹41,200</div>
+            <div id="rescuedRupeesText" style="font-size:0.75rem; color:var(--verified); font-weight:700; margin-top:2px;">₹0 rescued so far</div>
+          </div>
+          <div class="metric-tile">
+            <div class="metric-label">Pre-Auth Utilization (85% Rule)</div>
+            <div class="metric-value" id="preAuthRatioVal">141%</div>
+            <div id="preAuthSubText" style="font-size:0.75rem; color:var(--danger); font-weight:700; margin-top:2px;">₹1,18,400 billed vs ₹84,000 pre-auth</div>
+          </div>
+          <div class="metric-tile">
+            <div class="metric-label">Doctor Clinical Attestation</div>
+            <div class="metric-value" id="doctorStatusVal">Pending</div>
+            <div id="doctorSubText" style="font-size:0.75rem; color:var(--ink-secondary); margin-top:2px;">1-tap WebSocket verification ready</div>
+          </div>
+        </div>
+
+        <!-- Accessible Modern Tablist -->
+        <div class="cs-tablist" role="tablist" aria-label="ClaimShield Audit Modules">
+          <button type="button" role="tab" class="cs-tab" id="tab-xray" aria-selected="true" data-panel="panel-xray">
+            01. Dual-PDF Claim X-Ray
+          </button>
+          <button type="button" role="tab" class="cs-tab" id="tab-tariff" aria-selected="false" data-panel="panel-tariff">
+            02. IRDAI &amp; Room-Rent Simulator
+          </button>
+          <button type="button" role="tab" class="cs-tab" id="tab-doctor" aria-selected="false" data-panel="panel-doctor">
+            03. Live 15s Doctor Sign-Off PWA
+          </button>
+          <button type="button" role="tab" class="cs-tab" id="tab-sla" aria-selected="false" data-panel="panel-sla">
+            04. 3-Hr SLA, Rebuttal &amp; NHCX
+          </button>
+          <button type="button" role="tab" class="cs-tab" id="tab-ml" aria-selected="false" data-panel="panel-ml">
+            05. Dataset &amp; ML Classifier Lab
+          </button>
+        </div>
+
+        <!-- TAB PANEL 1: DUAL-PDF CLAIM X-RAY -->
+        <div role="tabpanel" id="panel-xray" aria-labelledby="tab-xray">
+          <div class="panel-inner">
+            <div class="xray-grid">
+              <!-- Left Audit Risk Rail -->
+              <div>
+                <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.6rem;">
+                  <span class="subhead-italic" style="font-size:0.95rem;">Detected Rejection Traps</span>
+                  <button type="button" class="btn btn-tangerine" id="fixAllDeterministicBtn" style="padding:0.35rem 0.78rem; font-size:0.75rem;">
+                    1-Click Fix All Rules ⚡
+                  </button>
+                </div>
+                <div class="risk-rail" id="riskRailContainer"></div>
+              </div>
+
+              <!-- Center: Draft Itemized Bill PDF with Bounding Boxes -->
+              <div class="pdf-sheet">
+                <div class="pdf-sheet-bar">
+                  <span id="billPdfTitle">DRAFT_ITEMIZED_BILL.pdf</span>
+                  <span style="color:#FFB084;">Click risk card → highlights BBox</span>
+                </div>
+                <div class="pdf-paper" id="billPdfCanvas"></div>
+              </div>
+
+              <!-- Right: Draft Discharge Summary PDF with Bounding Boxes -->
+              <div class="pdf-sheet">
+                <div class="pdf-sheet-bar">
+                  <span id="dischargePdfTitle">DRAFT_DISCHARGE_SUMMARY.pdf</span>
+                  <span id="addendumBadge" style="color:#99F6E4;">Chart Evidence Anchor</span>
+                </div>
+                <div class="pdf-paper" id="dischargePdfCanvas"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB PANEL 2: IRDAI & ROOM-RENT PROPORTIONATE SIMULATOR -->
+        <div role="tabpanel" id="panel-tariff" aria-labelledby="tab-tariff" hidden="until-found">
+          <div class="panel-inner">
+            <div class="editorial-two-col" style="align-items:stretch;">
+              <div style="background:#FFFFFF; border:1px solid var(--border-hairline); border-radius:20px; padding:1.4rem;">
+                <p class="subhead-italic" style="font-size:1rem;">IRDAI Proportionate Room-Rent Haircut Calculator</p>
+                <h3 style="margin:0.3rem 0 0.75rem; color:var(--cobalt); font-size:1.3rem;">Simulate Surgeon, OT &amp; Consultant Cuts Before Billing</h3>
+                <p style="font-size:0.83rem; color:var(--ink-secondary); margin:0 0 1.1rem;">
+                  When a patient occupies a room above their policy room-rent cap, TPAs slash all associated professional charges (Surgeon, Anesthetist, OT, Visits) in exact proportion—while IRDAI exempts MRP medicines, diagnostics, and implants.
+                </p>
+
+                <div style="display:grid; gap:1rem;">
+                  <label style="font-size:0.82rem; font-weight:700; color:var(--ink);">
+                    Policy Eligible Room-Rent Cap: <strong id="capReadout" style="color:var(--cobalt);">₹3,000 / day</strong>
+                    <input type="range" id="roomCapSlider" min="2000" max="10000" step="500" value="3000" style="width:100%; accent-color:var(--cobalt); margin-top:6px;" />
+                  </label>
+
+                  <label style="font-size:0.82rem; font-weight:700; color:var(--ink);">
+                    Billed Occupied Room Tariff: <strong id="occupiedReadout" style="color:var(--tangerine-deep);">₹6,000 / day (Deluxe)</strong>
+                    <input type="range" id="roomOccupiedSlider" min="2000" max="12000" step="500" value="6000" style="width:100%; accent-color:var(--tangerine); margin-top:6px;" />
+                  </label>
+
+                  <label style="font-size:0.82rem; font-weight:700; color:var(--ink);">
+                    Associated Surgeon + OT + Anesthesia + Visit Charges: <strong id="assocChargesReadout" style="color:var(--cobalt);">₹44,000</strong>
+                    <input type="range" id="assocChargesSlider" min="15000" max="150000" step="2000" value="44000" style="width:100%; accent-color:var(--cobalt); margin-top:6px;" />
+                  </label>
+                </div>
+
+                <div id="roomSimResultBox" style="margin-top:1.2rem; padding:1rem; border-radius:14px; background:var(--tangerine-soft); border:1.35px solid var(--tangerine);"></div>
+              </div>
+
+              <!-- Right Column: Pre-Auth 85% Enhancement Drift + Surgical Implant 3-Proof Vault -->
+              <div style="display:flex; flex-direction:column; gap:1rem;">
+                <div style="background:#FFFFFF; border:1px solid var(--border-hairline); border-radius:20px; padding:1.25rem;">
+                  <div style="display:flex; justify-content:space-between; align-items:center;">
+                    <span class="subhead-italic">F1 • Pre-Auth vs Running Bill Enhancement Guard</span>
+                    <span class="tangerine-capsule" id="enhanceAlertPill">85% Threshold Breached</span>
+                  </div>
+                  <p style="font-size:0.82rem; color:var(--ink-secondary); margin:0.55rem 0 0.85rem;">
+                    TPAs reject retrospective enhancements filed after final bill generation. Auto-draft an interim clinical enhancement request while the patient is still admitted:
+                  </p>
+                  <button type="button" class="btn btn-cobalt" id="draftEnhancementBtn">Auto-Draft Interim Enhancement Request →</button>
+                  <pre id="enhancementDraftOutput" hidden style="margin-top:0.85rem; padding:0.85rem; background:var(--bg-canvas); border-radius:12px; font-size:0.76rem; white-space:pre-wrap; border:1px solid var(--border-hairline);"></pre>
+                </div>
+
+                <div style="background:#FFFFFF; border:1px solid var(--border-hairline); border-radius:20px; padding:1.25rem;">
+                  <div style="display:flex; justify-content:space-between; align-items:center;">
+                    <span class="subhead-italic">F3 • Surgical Implant 3-Proof Vault</span>
+                    <span class="tangerine-capsule" id="implantStatusPill">Verify Serial + Invoice + NPPA</span>
+                  </div>
+                  <p style="font-size:0.82rem; color:var(--ink-secondary); margin:0.55rem 0 0.85rem;">
+                    Ortho, cardiac &amp; cataract claims lose 100% of implant value if peel-off batch sticker, GST vendor invoice, or NPPA price cap is missing.
+                  </p>
+                  <div style="display:flex; flex-wrap:wrap; gap:0.55rem;">
+                    <button type="button" class="btn btn-tangerine" id="verifyImplantBtn">Simulate OT Barcode Sticker &amp; GST Match ✓</button>
+                  </div>
+                  <div id="implantMatchResult" style="font-size:0.79rem; color:var(--verified); font-weight:700; margin-top:0.65rem;"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB PANEL 3: LIVE 15-SECOND DOCTOR SIGN-OFF MOBILE PWA -->
+        <div role="tabpanel" id="panel-doctor" aria-labelledby="tab-doctor" hidden="until-found">
+          <div class="panel-inner">
+            <div class="doctor-split-grid">
+              <div style="background:#FFFFFF; border:1px solid var(--border-hairline); border-radius:22px; padding:1.5rem;">
+                <p class="subhead-italic" style="font-size:1rem;">Real-Time Multi-Device WebSocket / BroadcastChannel Loop</p>
+                <h3 class="display-cobalt" style="font-size:2.1rem; margin:0.25rem 0 0.75rem;">
+                  doctor 15s <span class="pill-ring">attestation</span>
+                </h3>
+                <p style="font-size:0.88rem; line-height:1.58; color:var(--ink-secondary); margin:0 0 1.1rem;">
+                  Billing clerks can never fabricate clinical justifications. Clicking <strong>Ping Treating Doctor</strong> dispatches a live card to the embedded mobile PWA on the right <em>and</em> any second browser window opened via <strong>Doctor 15s PWA ↗</strong>. Tap Confirm on the phone to watch the Readiness Score jump live.
+                </p>
+
+                <div style="display:flex; flex-wrap:wrap; gap:0.65rem; margin-bottom:1.2rem;">
+                  <button type="button" class="btn btn-tangerine" id="pingDoctorWsBtn">
+                    Ping Treating Doctor's Phone Now ⚡
+                  </button>
+                  <button type="button" class="btn btn-outline" id="openSecondTabDoctorBtn">
+                    Open Separate Doctor Phone Window ↗
+                  </button>
+                </div>
+
+                <div style="background:var(--bg-canvas); border:1px solid var(--border-hairline); border-radius:14px; padding:0.95rem;">
+                  <div style="font-size:0.76rem; font-weight:800; color:var(--cobalt); margin-bottom:0.4rem;">LIVE WEBSOCKET ATTESTATION LOG</div>
+                  <div id="wsEventLog" style="font-family:monospace; font-size:0.76rem; color:var(--ink-secondary); line-height:1.55;">
+                    [Ready] Waiting for Billing Desk to dispatch clinical verification card...
+                  </div>
+                </div>
+              </div>
+
+              <!-- Interactive Mobile Phone Frame -->
+              <div class="phone-bezel" aria-label="Treating Doctor Mobile PWA Preview">
+                <div class="phone-screen" id="embeddedPhoneScreen">
+                  <div>
+                    <div style="display:flex; justify-content:space-between; align-items:center; padding-bottom:0.7rem; border-bottom:1px solid var(--border-hairline);">
+                      <span style="font-weight:800; font-size:0.84rem; color:var(--cobalt);">ClaimShield Doctor PWA</span>
+                      <span class="tangerine-capsule" style="padding:0.18rem 0.6rem; font-size:0.7rem;" id="phoneLiveBadge">Live Sync</span>
+                    </div>
+
+                    <div id="phoneCardBody" style="margin-top:0.9rem;">
+                      <!-- Populated dynamically from active hospital case -->
+                    </div>
+                  </div>
+
+                  <div style="padding-top:0.8rem; border-top:1px solid var(--border-hairline);">
+                    <button type="button" class="btn btn-cobalt" id="phoneConfirmSignBtn" style="width:100%; padding:0.72rem;">
+                      Tap to Confirm &amp; E-Sign Addendum ✓
+                    </button>
+                    <div style="font-size:0.7rem; color:var(--ink-secondary); text-align:center; margin-top:0.45rem;">
+                      Grounded in chart vitals • DPDP &amp; IRDAI audit-logged
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB PANEL 4: 3-HOUR IRDAI SLA CLOCK, QUERY REBUTTAL & NHCX FHIR EXPORT -->
+        <div role="tabpanel" id="panel-sla" aria-labelledby="tab-sla" hidden="until-found">
+          <div class="panel-inner">
+            <div class="editorial-two-col" style="align-items:stretch;">
+              <!-- Left: IRDAI 3-Hour Statutory Discharge SLA Timer -->
+              <div style="background:#FFFFFF; border:1px solid var(--border-hairline); border-radius:20px; padding:1.4rem;">
+                <span class="subhead-italic">F2 • IRDAI Master Circular IRDAI/HLT/CIR/PRO/84/5/2024</span>
+                <h3 style="color:var(--cobalt); font-size:1.35rem; margin:0.3rem 0 0.5rem;">3-Hour Final Discharge Statutory SLA Clock</h3>
+                <p style="font-size:0.83rem; color:var(--ink-secondary); margin:0 0 1rem;">
+                  Once final discharge documents are filed, the TPA must decide within <strong>180 minutes</strong>. Any extra room/hospital charges caused by delay past 3 hours must be borne by the <strong>insurer from shareholder funds</strong>.
+                </p>
+
+                <div style="background:var(--cobalt-soft); border:1.5px solid var(--cobalt); border-radius:16px; padding:1.1rem; text-align:center; margin-bottom:1rem;">
+                  <div style="font-size:0.75rem; font-weight:800; color:var(--cobalt); letter-spacing:0.08em;">ELAPSED TPA DISCHARGE SLA WINDOW</div>
+                  <div id="slaTimerDisplay" style="font-size:2.4rem; font-weight:900; color:var(--cobalt); font-variant-numeric:tabular-nums; margin:0.2rem 0;">01:42:18 / 03:00:00</div>
+                  <div id="slaTimerStatus" style="font-size:0.8rem; font-weight:700; color:var(--verified);">Within Statutory 3-Hour Window • Insurer Notified</div>
+                </div>
+
+                <div style="display:flex; flex-wrap:wrap; gap:0.55rem;">
+                  <button type="button" class="btn btn-outline" id="simulateSlaBreachBtn">Simulate &gt;3 Hr TPA Delay Breach</button>
+                  <button type="button" class="btn btn-tangerine" id="downloadNhcxJsonBtn">Download NHCX FHIR .json ↓</button>
+                  <button type="button" class="btn btn-cobalt" id="exportCleanPacketBtn">Export Clean IRDAI Claim Dossier ↓</button>
+                </div>
+
+                <pre id="slaPenaltyNoticeBox" hidden style="margin-top:0.9rem; padding:0.9rem; background:var(--danger-soft); border:1px solid var(--danger); border-radius:12px; font-size:0.75rem; white-space:pre-wrap; color:#7F1D1D;"></pre>
+              </div>
+
+              <!-- Right: Incoming TPA Query Rebuttal Copilot -->
+              <div style="background:#FFFFFF; border:1px solid var(--border-hairline); border-radius:20px; padding:1.4rem;">
+                <span class="subhead-italic">F6 • Policy-Grounded TPA Query Rebuttal Copilot</span>
+                <h3 style="color:var(--cobalt); font-size:1.35rem; margin:0.3rem 0 0.5rem;">Turn Cryptic TPA Queries into Cited Replies in 10 Seconds</h3>
+                <label style="display:block; font-size:0.78rem; font-weight:700; margin-bottom:0.4rem;">Select or Paste Incoming TPA Query:</label>
+                <select id="tpaQueryPreset" style="width:100%; padding:0.55rem; border-radius:10px; border:1px solid var(--border-hairline); font-family:inherit; font-size:0.82rem; margin-bottom:0.55rem;">
+                  <option value="icu">Query 1: "Justify 48hr ICU admission &amp; IV Meropenem; clarify why not managed in ward."</option>
+                  <option value="ped">Query 2: "Discharge note mentions HTN/DM history; clarify exact duration under 24-month PED clause."</option>
+                  <option value="consumables">Query 3: "Deduction of ₹6,400 applied towards gloves, syringes, cannula &amp; oximeter probe."</option>
+                </select>
+                <textarea id="tpaQueryInput" rows="2" style="width:100%; padding:0.6rem; border-radius:10px; border:1px solid var(--border-hairline); font-family:inherit; font-size:0.82rem;" placeholder="Or type any custom TPA query..."></textarea>
+                <button type="button" class="btn btn-cobalt" id="generateRebuttalBtn" style="margin-top:0.55rem;">Draft Chart-Grounded IRDAI Rebuttal →</button>
+                <pre id="rebuttalOutputBox" style="margin-top:0.75rem; padding:0.85rem; background:var(--bg-canvas); border:1px solid var(--border-hairline); border-radius:12px; font-size:0.76rem; white-space:pre-wrap; max-height:210px; overflow-y:auto;">Click "Draft Chart-Grounded IRDAI Rebuttal" to compile clinical vitals + exact IRDAI Master Circular citations.</pre>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB PANEL 5: DATASET & ML CLASSIFIER LAB (MATCHING SLIDE 7 OF SWADWISE) -->
+        <div role="tabpanel" id="panel-ml" aria-labelledby="tab-ml" hidden="until-found">
+          <div class="panel-inner">
+            <div class="editorial-two-col" style="align-items:start;">
+              <div style="background:#FFFFFF; border:1px solid var(--border-hairline); border-radius:20px; padding:1.4rem;">
+                <span class="subhead-italic">Live In-Browser TF-IDF + Char N-Gram Classifier</span>
+                <h3 style="color:var(--cobalt); font-size:1.35rem; margin:0.3rem 0 0.5rem;">Test Any Noisy Indian Hospital Bill Line Item</h3>
+                <p style="font-size:0.83rem; color:var(--ink-secondary); margin:0 0 0.9rem;">
+                  Hospital HMS software prints messy abbreviations (<code>"STRL NITRILE EXAM GLV PR"</code>, <code>"ADULT UNDERPAD XL"</code>, <code>"INJ MEROPENEM 1G"</code>). Type or click a sample below to classify it against our 120-item IRDAI Schedule I–III corpus:
+                </p>
+
+                <div style="display:flex; gap:0.5rem; margin-bottom:0.7rem;">
+                  <input type="text" id="mlTestInput" value="STRL NITRILE EXAM GLOVES PAIR (QTY 6)" style="flex:1; padding:0.65rem 0.9rem; border-radius:99px; border:1.4px solid var(--cobalt); font-family:inherit; font-size:0.85rem;" />
+                  <button type="button" class="btn btn-tangerine" id="runMlClassifyBtn">Classify Line</button>
+                </div>
+
+                <div style="display:flex; flex-wrap:wrap; gap:0.4rem; margin-bottom:1rem;">
+                  <button type="button" class="case-chip ml-sample-chip" data-sample="STRL NITRILE EXAM GLOVES PAIR">Gloves Pair</button>
+                  <button type="button" class="case-chip ml-sample-chip" data-sample="HAND SANITIZER STERILLIUM 500ML">Sterillium Sanitizer</button>
+                  <button type="button" class="case-chip ml-sample-chip" data-sample="INJ PIPERACILLIN TAZOBACTAM 4.5G">Inj Tazobactam 4.5g</button>
+                  <button type="button" class="case-chip ml-sample-chip" data-sample="TITANIUM TIBIA LOCKING PLATE IMPLANT">Titanium Tibia Plate</button>
+                  <button type="button" class="case-chip ml-sample-chip" data-sample="TPA DOCUMENTATION REGISTRATION FOLDER FEE">TPA File Fee</button>
+                </div>
+
+                <div id="mlPredictionCard" style="padding:1rem; border-radius:14px; background:var(--cobalt-soft); border:1.35px solid var(--cobalt);"></div>
+              </div>
+
+              <!-- Right: Verified Python Benchmark Readout (Slide 7 Twin) -->
+              <div style="background:#FFFFFF; border:1px solid var(--border-hairline); border-radius:20px; padding:1.4rem;">
+                <span class="subhead-italic">Reproducible Benchmark (ml_benchmark/train_irdai_classifier.py)</span>
+                <div style="display:grid; grid-template-columns:1fr 1fr; gap:0.85rem; margin:0.8rem 0 1rem;">
+                  <div style="background:var(--cobalt-soft); border-radius:14px; padding:0.95rem;">
+                    <div style="font-size:1.95rem; font-weight:900; color:var(--cobalt);">93.33%</div>
+                    <div style="font-size:0.77rem; font-weight:700; color:var(--ink);">5-Fold Stratified CV Accuracy</div>
+                    <div style="font-size:0.72rem; color:var(--ink-secondary); margin-top:2px;">120 distinct IRDAI Schedule I–III items</div>
+                  </div>
+                  <div style="background:var(--tangerine-soft); border-radius:14px; padding:0.95rem;">
+                    <div style="font-size:1.95rem; font-weight:900; color:var(--tangerine-deep);">90.00%</div>
+                    <div style="font-size:0.77rem; font-weight:700; color:var(--ink);">Strict Unseen Holdout Accuracy</div>
+                    <div style="font-size:0.72rem; color:var(--ink-secondary); margin-top:2px;">Zero duplicate leakage across splits</div>
+                  </div>
+                </div>
+
+                <div style="padding:0.85rem 1rem; border-radius:12px; background:var(--bg-canvas); border:1px solid var(--border-hairline); font-size:0.78rem; color:var(--ink-secondary); line-height:1.5;">
+                  <strong style="color:var(--cobalt);">DATASET &amp; VALIDATION NOTE:</strong> Real hospital TPA bills contain patient data protected under India's DPDP Act 2023. Our benchmark evaluates noisy HMS line-item classification on official IRDAI non-payable schedules, while 100% of rupee room-rent &amp; enhancement math runs deterministically. All clinical outputs require 1-tap treating-doctor attestation.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==================== CLOSING BANNER ==================== -->
+    <section class="editorial-shell" aria-labelledby="closing-heading">
+      <div class="slide-frame" style="text-align:left; border-bottom:0;">
+        <h2 id="closing-heading" class="display-cobalt" style="font-size:clamp(2.5rem, 6.8vw, 5.8rem); line-height:0.95;">
+          Protect Revenue,<br />
+          Secure <span class="pill-ring">Discharge</span>
+        </h2>
+        <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:flex-end; gap:1.5rem; margin-top:1.75rem;">
+          <p style="max-width:54ch; font-size:0.93rem; line-height:1.6; color:var(--ink-secondary); margin:0;">
+            Cashless insurance is more than a settlement advice—it is working capital that keeps 20–60 bed community hospitals alive. Don't just fight TPA claim rejections 60 days later. <strong>Prevent them before submission.</strong>
+          </p>
+          <div style="font-size:0.85rem;">
+            <strong>ClaimShield Team</strong> &nbsp;•&nbsp; <span style="color:var(--tangerine); font-style:italic; font-weight:700;">Built on Research: arXiv:2611.09423 &amp; arXiv:2609.27844</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
